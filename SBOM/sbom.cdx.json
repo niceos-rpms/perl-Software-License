@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Software-License"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Software-License",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Software-License"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.104007-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1fcaab6f613d8bc05034eef1056f7533ebc914af1fbe8466993ab99d4227d715"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2146a83beb1b8c18196fc5ccad7d9d9085789a7b82db74456865124b9e7c3000"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Software-License@0.104007-1",
+      "type": "library",
+      "version": "0.104007-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "81462da3cd9e745901f29ff006c4c804cc9db017ccf45154b3cd9558540bc191"
+        }
+      ],
+      "name": "Software-License-0.104007.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/L/LE/LEONT/Software-License-0.104007.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Software-License-0.104007.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Software-License"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Software-License",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Software-License"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.104007-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1fcaab6f613d8bc05034eef1056f7533ebc914af1fbe8466993ab99d4227d715"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2146a83beb1b8c18196fc5ccad7d9d9085789a7b82db74456865124b9e7c3000"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Software-License@0.104007-1",
+      "type": "library",
+      "version": "0.104007-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

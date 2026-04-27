@@ -1,0 +1,111 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-software-license:perl-software-license:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(Data::Section)",
+      "perl(ExtUtils::MakeMaker) >= 6.78",
+      "perl(File::Spec)",
+      "perl(IO::Dir)",
+      "perl(Module::Load)",
+      "perl(Test::More) >= 0.88",
+      "perl(Text::Template)",
+      "perl(Try::Tiny)",
+      "perl(parent)",
+      "perl(strict)",
+      "perl(utf8)",
+      "perl(warnings)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Software-License@0.104007-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "2146a83beb1b8c18196fc5ccad7d9d9085789a7b82db74456865124b9e7c3000",
+  "metadata_format": 2,
+  "package_dir": "perl-Software-License",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Software-License.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Software-License-0.104007.tar.gz",
+        "gost12": "81329befec9fa4a3a5aa10708ecc154aedb12c563b6f29c2a0461e4c8d781aa2",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Software-License-0.104007.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/L/LE/LEONT/Software-License-0.104007.tar.gz",
+        "sha256": "81462da3cd9e745901f29ff006c4c804cc9db017ccf45154b3cd9558540bc191",
+        "size": 127297,
+        "token": "https://cpan.metacpan.org/authors/id/L/LE/LEONT/Software-License-0.104007.tar.gz",
+        "wanted": "Software-License-0.104007.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.104007-1",
+    "gost12": "f37f4fd03a31ae2cfaa3396463921f10d51cea7974d725625dd73899bb5fe4df",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Software-License",
+    "preprocessed_sha256": "1aa39c32b926d8596510710a1fd426062476c8f116c32ee750ecab838c9dff32",
+    "release": "1",
+    "sha256": "1fcaab6f613d8bc05034eef1056f7533ebc914af1fbe8466993ab99d4227d715",
+    "summary": "Templated software licenses",
+    "url": "https://metacpan.org/release/Software-License",
+    "version": "0.104007"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
